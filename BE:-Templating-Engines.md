@@ -18,6 +18,14 @@ _"EJS is een template engine voor Node en voor de browser. Met ejs verbind je de
 **Laten we kijken wat de templating engine handlebars inhoudt:**
 _Handlebars is een logica-loze templating engine die dynamisch je HTML pagina genereert. Het is een uitbreiding van Mustache met een paar extra mogelijkheden. Mustache is volledig logica-loos maar Handlebars voegt minimale logica toe dankzij het gebruik van enkele helpers (zoals `if`, `with`, `unless`, `each` en meer) ._
 
+Bronnen:
+https://dzone.com/articles/nodejs-tutorial-for-beginners-part-2-working-with
+https://www.sitepoint.com/a-beginners-guide-to-pug/
+https://www.sitepoint.com/a-beginners-guide-to-handlebars/
+
+Door een aantal bronnen die ik heb gelezen,
+Ga ik uiteindelijk kiezen voor EJS.
+Het voelt wat vertrouwder aan omdat je eigenlijk nog steeds je eigen HTML code schrijft, en dat is voor mij gewoon minder verwarrend.
 
 
 
