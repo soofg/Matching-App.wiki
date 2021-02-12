@@ -16,6 +16,8 @@ _"Pug is een template engine voor Node en voor de browser. Het codeert naar HTML
 _"EJS is een template engine voor Node en voor de browser. Met ejs verbind je de html met een ejs.file doormiddel van express, endan kun je eigenlijk normale HTML schrijven die je gewend bent.
 
 **Laten we kijken wat de templating engine handlebars inhoudt:**
-_"EJS is een template engine voor Node en voor de browser. Met ejs verbind je de html met een ejs.file doormiddel van express, endan kun je eigenlijk normale HTML schrijven die je gewend bent.
+_Handlebars is een logica-loze templating engine die dynamisch je HTML pagina genereert. Het is een uitbreiding van Mustache met een paar extra mogelijkheden. Mustache is volledig logica-loos maar Handlebars voegt minimale logica toe dankzij het gebruik van enkele helpers (zoals if, with, unless, each en meer) die we verder in dit artikel zullen bespreken. Feitelijk kunnen we zeggen dat Handlebars een superset is van Mustache._
+
+
 
 
