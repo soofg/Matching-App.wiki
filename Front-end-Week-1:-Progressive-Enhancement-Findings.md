@@ -33,3 +33,9 @@ Met _`push`._ voeg je een waarde toe aan het einde van de array.
 Met `pop `verwijder je een waarde aan het einde van de array.
 
 ******Objects******
+Met objects kun je andere soorten informatie invullen dan alleen cijfers.
+
+# Chapter 13: JavaScript And The Browser
+**Een netwerkprotocol** beschrijft een stijl van communicatie over een netwerk. Er zijn protocollen voor het verzenden van **e-mail**, voor het ophalen van e-mail, voor het delen van bestanden, en zelfs voor het controleren van computers die toevallig zijn geïnfecteerd met kwaadaardige software.
+
+Het Hypertext Transfer Protocol (HTTP) is bijvoorbeeld een protocol voor het ophalen van stukjes informatie, zoals webpagina's of afbeeldingen. 
