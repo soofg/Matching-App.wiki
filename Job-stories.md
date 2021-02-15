@@ -2,6 +2,7 @@
 # Job Stories
 
 **versie 1**
+
 When I want to find an outfit for a specific occasion, I want to be able to get good recommendations, so I can enjoy the activity I am going to.
 
 When I want to find an outfit for a specific occasion, I want it to be measured by the weather conditions, so I don't dress too hot or too cold.
@@ -24,6 +25,9 @@ When I want to find an outfit for a specific occasion, I want to be able to sele
 - Wanneer een andere gebruiker een outfit voor een andere gebruiker uitkiest, wil ik een beoordeling kunnen geven, zodat anderen gebruikers oook een beeld kunnen krijgen.
 
 **Gekozen Job story**
-- 
+
+- Wanneer ik een outfit wil vinden voor een bepaalde gelegenheid, dan wil ik dat ik kan zien wie goede recensies heeft, zodat ik zoveel mogelijk van de gelegenheid kan genieten.
+
+
 
 
