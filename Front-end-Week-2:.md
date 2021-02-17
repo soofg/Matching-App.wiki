@@ -2,7 +2,8 @@
 
 **Event Handlers**
 Event handlers zijn gebeurtenissen (events) die plaatsvinden in de browser.
-Dit wordt aan de code doorgegeven wanneer zich een gebeurtenis voordoet. Door handlers te maken voor deze specifieke gebeurtenissen (handelingen van gebruikers) kan de browser ze herkennen.
+Dit wordt aan de code doorgegeven wanneer zich een gebeurtenis voordoet.
+Door handlers te maken voor deze specifieke gebeurtenissen (handelingen van gebruikers) kan de browser ze herkennen.
 
 ``<p>Click this document to activate the handler.</p>``
 
@@ -38,8 +39,13 @@ In dit geval staat `window` voor het hele venster van het document.
 
 `</script>`
 
-Een handler wordt gelinkt aan de button (een object), en de addEventListener roept de eerste eventhandler (handeling) aan en linkt deze aan de button.
-Dus als iemand de klikt op de button wordt deze eventhandler geactiveerd en dus herkent.
+Je hebt de button variable, en de addEventListener registreert binnengekomen handelingen van gebruikers, dat is een Event object.
+Een event object is dus de directe handeling op de browser door de gebruiker.
+Dus als iemand bijvoorbeeld klikt op de button wordt deze eventhandler geactiveerd en dus herkent.
+Voorbeelden van event objects zijn dus `click, mousedown, drag` etc.
 
-**Event objects**
+**Propagation**
+`stopPropagation` methode wordt gebruikt om ervoor te zorgen dat de eventhandlers niet op andere delen van de code overschakelen (de parents).
+Hiervoor kan je ook de `target` methode gebruiken, waardoor je dus doelt op een event (bijv. de button)
+`.preventDefault` zorgt ervoor dat de browser niet op de standaard manier een event gaat uitvoeren (bijv. de pijl omlaag drukt, schuift de browser de pagina omlaag) met .preventDefault kan je ditt dus stopzetten.
 
