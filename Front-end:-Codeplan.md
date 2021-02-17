@@ -3,13 +3,15 @@ Only html sketch of design; - visualise what user will see and what’s possible
 html + css sketch of design - short description of changes in layout.
 html + css + js sketch of design - short description of extra functionalities.
 
-alleen html schets van het ontwerp; - visualiseer wat de gebruiker te zien krijgt en wat er mogelijk is.
-html + css schets van ontwerp - korte beschrijving van veranderingen in layout.
-html + css + js schets van ontwerp - korte beschrijving van extra functionaliteiten.
-
 ### Design Schetsen van het ontwerp:
 
-![](/user/Desktop/Blok%20Tech/Landingspagina.jpg)
+![image](https://github.com/soofg/Matching-App/blob/main/MatchingApp%20Ontwerp%20XD/Landingspagina.jpg?raw=true)
+![image](https://github.com/soofg/Matching-App/blob/main/MatchingApp%20Ontwerp%20XD/Menu%20%E2%80%93%201.jpg?raw=true)
+![image](https://github.com/soofg/Matching-App/blob/main/MatchingApp%20Ontwerp%20XD/Formulier.jpg?raw=true)
+![image](https://github.com/soofg/Matching-App/blob/main/MatchingApp%20Ontwerp%20XD/Aanvragen.jpg?raw=true)
+![image](https://github.com/soofg/Matching-App/blob/main/MatchingApp%20Ontwerp%20XD/Make%20the%20outfit.jpg?raw=true)
+![image](https://github.com/soofg/Matching-App/blob/main/MatchingApp%20Ontwerp%20XD/Verzend%20de%20outfit.jpg?raw=true)
+![image](https://github.com/soofg/Matching-App/blob/main/MatchingApp%20Ontwerp%20XD/Make%20the%20outfit%20%E2%80%93%201.jpg?raw=true)
 
 
 ### Veranderingen in de layout:
