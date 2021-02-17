@@ -49,3 +49,13 @@ Voorbeelden van event objects zijn dus `click, mousedown, drag` etc.
 Hiervoor kan je ook de `target` methode gebruiken, waardoor je dus doelt op een event (bijv. de button)
 `.preventDefault` zorgt ervoor dat de browser niet op de standaard manier een event gaat uitvoeren (bijv. de pijl omlaag drukt, schuift de browser de pagina omlaag) met .preventDefault kan je ditt dus stopzetten.
 
+# Chapter 18: HTTP and Forms
+`eloquentjavascript.net/18_http.html`
+de browser zoekt eerst het adres op van de server die is gekoppeld aan _eloquentjavascript.net_ en probeert een TCP-verbinding te openen op poort 80.
+Poort 80 is de standaardpoort voor HTTP-verkeer.
+
+De browser communiceert dan met de server, en de server weer met de browser en opent het aangevraagde 'document' door de gebruiker.
+De aanvraag van de gebruiker noemen we een `request`.
+Dit is deze request:
+`GET /18_http.html HTTP/1.1`
+
