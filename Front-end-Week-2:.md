@@ -40,3 +40,6 @@ In dit geval staat `window` voor het hele venster van het document.
 
 Een handler wordt gelinkt aan de button (een object), en de addEventListener roept de eerste eventhandler (handeling) aan en linkt deze aan de button.
 Dus als iemand de klikt op de button wordt deze eventhandler geactiveerd en dus herkent.
+
+**Event objects**
+
