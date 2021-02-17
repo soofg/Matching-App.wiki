@@ -10,12 +10,12 @@ html + css + js schets van ontwerp - korte beschrijving van extra functionalitei
 ### Design Schetsen van het ontwerp:
 
 
-### Veranderingen in de layout:### 
+### Veranderingen in de layout:
 Home:
 - Fade-in afbeeldingen
 
 Menu:
 - Menuknoppen schuiven in
 
-### Beschrijving van extra functionaliteiten:### 
+### Beschrijving van extra functionaliteiten: 
 
