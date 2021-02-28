@@ -8,3 +8,7 @@ Beautify is een formatter die code netter uitlijnt. Hierdoor worden je code bete
 Je kan het ook gebruiken in HTML, CSS en Javascript. Zelf gebruikte ik het in Brackets editor.
 
 **Linter**
+
+
+**Bronnen**
+https://www.designbombs.com/best-free-brackets-extensions/
