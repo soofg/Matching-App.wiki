@@ -14,3 +14,8 @@ Je kan het gebruiken voor je Javascript
 **Bronnen**
 https://www.designbombs.com/best-free-brackets-extensions/
 https://eslint.org/docs/user-guide/getting-started#:~:text=ESLint%20is%20a%20tool%20for,uses%20Espree%20for%20JavaScript%20parsing.
+
+# Local
+Text Editors Themes
+- Sublime text editors
+s
