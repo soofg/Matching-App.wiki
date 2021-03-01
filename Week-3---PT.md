@@ -36,4 +36,7 @@ Dracula, Gravity, Spacegray, One dark, Freesia etc.
 
 Ik heb de Dracula Official plugin gedownload!
 
+**Bronnen**
+https://wpdatatables.com/sublime-text-themes/
+
 ## Text Editor Settings
