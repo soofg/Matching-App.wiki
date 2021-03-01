@@ -40,3 +40,6 @@ Ik heb de Dracula Official plugin gedownload!
 https://wpdatatables.com/sublime-text-themes/
 
 ## Text Editor Settings
+
+Gelezen bron:
+https://supunkavinda.blog/vscode-editing-settings-json
