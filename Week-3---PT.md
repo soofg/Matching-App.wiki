@@ -20,8 +20,9 @@ https://www.designbombs.com/best-free-brackets-extensions/
 
 https://eslint.org/docs/user-guide/getting-started#:~:text=ESLint%20is%20a%20tool%20for,uses%20Espree%20for%20JavaScript%20parsing.
 
-# Local
-## Text Editors Themes
+# the world of development tooling
+## Local
+### Text Editors Themes
 **Sublime text editors**
 
 Sublime Text is een van de meest populaire code-editors die je kunt vinden. Het heeft een heleboel handige functies om programmeurs te helpen productiever te zijn, zoals gesplitst bewerken, syntax highlighting, meerdere selecties, en aangepaste toetscombinaties.
@@ -43,3 +44,4 @@ https://wpdatatables.com/sublime-text-themes/
 
 Gelezen bron:
 https://supunkavinda.blog/vscode-editing-settings-json
+https://code.visualstudio.com/docs/getstarted/settings
