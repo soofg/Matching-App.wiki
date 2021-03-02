@@ -1,4 +1,6 @@
 ### Sofya's MatchingApp Wiki☁️
-[Het Concept](https://github.com/soofg/Matching-App/wiki/Concept)
 
+***
+
+[Het Concept](https://github.com/soofg/Matching-App/wiki/Concept)
 [Job Stories](https://github.com/soofg/Matching-App/wiki/Job-stories)
