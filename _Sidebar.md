@@ -4,5 +4,5 @@
 * [Job Stories](https://github.com/soofg/Matching-App/wiki/Job-stories)
 
 ### **Research**
-[Progressive Enchanchment]()
-[Frontend Samenvattingen]( )
+* [Progressive Enchanchment](https://github.com/soofg/Matching-App/wiki/Progressive-Enchancement)
+* [Frontend Samenvattingen]( )
