@@ -1,7 +1,7 @@
 # Progressive Enhancement Findings
 _Wat is Progressive Enhancement?_
 
-Progressive Enhancement is principe binnen webontwikkeling waarin webapplicaties de basis ontwikkelen die werkt en daarop extra lagen die de gebruikereveraring verbeteren zodat het gebruik makkelijker wordt.
+Progressive Enhancement is een ontwerpfilosofie die essentiele content en een goede functionaliteit voorop zet (de goede basis ontwikkelen), maar tegelijkertijd ervoor zorgen dat de gebruikers met de nieuwste / meest recents browsers de best mogelijke ervaring meekrijgen.  w
 
 Voorbeelden van Progressive Enchancement:
 - CSS
