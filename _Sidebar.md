@@ -6,10 +6,12 @@
 
 ### **Research**
 * [Progressive Enchanchment](https://github.com/soofg/Matching-App/wiki/Progressive-Enchancement)
-* [Frontend Samenvattingen]( )
+* [Formatters & Linters]( )
+* [Text editors]( )
 
 ### **Eloquent Javascript Book**
 * [Data Structures](https://github.com/soofg/Matching-App/wiki/Concept)
 * [JavaScript And The Browser](https://github.com/soofg/Matching-App/wiki/Concept)
 * [The Document Object Model](https://github.com/soofg/Matching-App/wiki/Concept)
 * [Handling Events](https://github.com/soofg/Matching-App/wiki/Concept)
+* [HTTP and Forms](https://github.com/soofg/Matching-App/wiki/Concept)
