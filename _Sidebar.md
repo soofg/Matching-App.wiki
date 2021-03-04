@@ -12,4 +12,4 @@
 * [Data Structures](https://github.com/soofg/Matching-App/wiki/Concept)
 * [JavaScript And The Browser](https://github.com/soofg/Matching-App/wiki/Concept)
 * [The Document Object Model](https://github.com/soofg/Matching-App/wiki/Concept)
-* [JavaScript And The Browser](https://github.com/soofg/Matching-App/wiki/Concept)
+* [Handling Events](https://github.com/soofg/Matching-App/wiki/Concept)
