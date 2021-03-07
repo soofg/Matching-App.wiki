@@ -12,4 +12,10 @@ versie 2
 * aanbevelingen
 * formulieren
 
+versie 3
+- filteren
+- kledingitems uitkiezen
+- formulieren versturen
+- 
+
 
