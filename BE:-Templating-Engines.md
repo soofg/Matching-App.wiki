@@ -10,22 +10,24 @@ _Een template engine is een programma dat verantwoordelijk is voor het opstellen
 ![](https://upload.wikimedia.org/wikipedia/en/thumb/a/a2/TempEngWeb016.svg/245px-TempEngWeb016.svg.png)
 
 **Laten we kijken wat de templating engine pug inhoudt:**
-_"Pug is een template engine voor Node en voor de browser. Het codeert naar HTML en heeft een vereenvoudigde syntaxis, wat je productiever en je code leesbaarder kan maken. Pug maakt het makkelijk om herbruikbare HTML te schrijven, maar ook om data uit een database of API te renderen."_
+_"Pug is een template engine voor Node en voor de browser. Het codeert naar HTML en heeft een vereenvoudigde syntaxis, wat productiever en je code leesbaarder kan maken. Pug maakt het makkelijk om herbruikbare HTML te schrijven, maar ook om data uit een database of API te renderen. Je hoeft bij pug veel minder code te schrijven waardoor het tijdbesparend is."_
 
 **Laten we kijken wat de templating engine ejs inhoudt:**
-_"EJS is een template engine voor Node en voor de browser. Met ejs verbind je de html met een ejs.file doormiddel van express, endan kun je eigenlijk normale HTML schrijven die je gewend bent.
+_"EJS is een template engine voor Node en voor de browser. Met ejs verbind je de html met een ejs.file doormiddel van express, en dan kun je eigenlijk normale HTML schrijven die je gewend bent. Verder kan je standaard partials inladen door termen als include te gebruiken. EJS is kenmerkend voor de haakjes namelijk _<%= title =%>_ hiermee laad je een stuk tekst in vanuit je index.js.
 
 **Laten we kijken wat de templating engine handlebars inhoudt:**
-_Handlebars is een logica-loze templating engine die dynamisch je HTML pagina genereert. Het is een uitbreiding van Mustache met een paar extra mogelijkheden. Mustache is volledig logica-loos maar Handlebars voegt minimale logica toe dankzij het gebruik van enkele helpers (zoals `if`, `with`, `unless`, `each` en meer) ._
+_Handlebars is een logica-loze templating engine die dynamisch je HTML pagina genereert. Het is een uitbreiding van Mustache met een paar extra mogelijkheden. Handlebars maakt gebruik van enkele helpers (zoals `if`, `with`, `unless`, `each` en meer) ._
+
+
+## Mijn keuze
+Door dit onderzoek heb ik een beter beeld gekregen wat template engines zijn en wat zij kunnen doen. Ik heb uiteindelijk gekozen voor EJS omdat
+het wat vertrouwder aanvoelt, je eigenlijk nog steeds veel standaard semantisch correcte HTML code, dit is voor mij de beste optie omdat dit allemaal vrij nieuw is. Wellicht dat we in de toekomst doorschuiven naar pug. 
 
 Bronnen:
 https://dzone.com/articles/nodejs-tutorial-for-beginners-part-2-working-with
 https://www.sitepoint.com/a-beginners-guide-to-pug/
 https://www.sitepoint.com/a-beginners-guide-to-handlebars/
 
-Door een aantal bronnen die ik heb gelezen,
-Ga ik uiteindelijk kiezen voor EJS.
-Het voelt wat vertrouwder aan omdat je eigenlijk nog steeds je eigen HTML code schrijft, en dat is voor mij gewoon minder verwarrend.
 
 
 
