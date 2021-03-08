@@ -1,21 +1,9 @@
-## Requirements List
-
-* weather tracker
-* Kledingartikelen
-* Prijsmeter
-* Informatie over wat je draagt bij welke occasion
-(wordt nog bijgewerkt)
-
-versie 2
-* medailles
-* filtersysteem
-* aanbevelingen
-* formulieren
-
-versie 3
-- filteren
+# ✧・ﾟRequirements List van Matching Clothing ・ﾟ✧
+- filteren op merk, categorie etc.
 - kledingitems uitkiezen
-- formulieren versturen
-- 
+- formulieren versturen voor outfit advies aanvragen
+- vriendenlijst kunnen bekijken
+- advies aanvragen van anderen gebruikers kunnen zien
+- profielen van gebruikers kunnen bekijken
 
 
