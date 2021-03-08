@@ -12,6 +12,8 @@ hoe groter hoe complexer de browser wordt.
 
 
 
+***
+
 
 **Bronnen**
 
