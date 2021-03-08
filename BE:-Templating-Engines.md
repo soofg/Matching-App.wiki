@@ -25,7 +25,9 @@ het wat vertrouwder aanvoelt, je eigenlijk nog steeds veel standaard semantisch 
 
 Bronnen:
 https://dzone.com/articles/nodejs-tutorial-for-beginners-part-2-working-with
+
 https://www.sitepoint.com/a-beginners-guide-to-pug/
+
 https://www.sitepoint.com/a-beginners-guide-to-handlebars/
 
 
