@@ -12,7 +12,7 @@
 * [Progressive Enchanchment](https://github.com/soofg/Matching-App/wiki/Progressive-Enchancement)
 * [Formatters & Linters](https://github.com/soofg/Matching-App/wiki/Formatters-&-Linters)
 * [Text editors]( )
-* [Command Line]( )
+* [Command Line: Git Strategy]( https://github.com/soofg/Matching-App/wiki/Command-Line-:-Git-Strategy)
 
 ### **Eloquent Javascript Book** _[Front-end]_
 * [Data Structures](https://github.com/soofg/Matching-App/wiki/Data-Structures)
