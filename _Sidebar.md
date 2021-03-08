@@ -11,7 +11,7 @@
 * [Template Engines](https://github.com/soofg/Matching-App/wiki/BE:-Templating-Engines )
 * [Progressive Enchanchment](https://github.com/soofg/Matching-App/wiki/Progressive-Enchancement)
 * [Formatters & Linters](https://github.com/soofg/Matching-App/wiki/Formatters-&-Linters)
-* [Text editors]( )
+* [Text editors](https://github.com/soofg/Matching-App/wiki/Text-Editors)
 * [Command Line: Git Strategy]( https://github.com/soofg/Matching-App/wiki/Command-Line-:-Git-Strategy)
 
 ### **Eloquent Javascript Book** _[Front-end]_
