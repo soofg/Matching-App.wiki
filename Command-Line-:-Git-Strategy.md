@@ -36,7 +36,8 @@ _twee branches samenvoegen tot een branch_
 `git branch`  
 _geeft aan in welke branch je project zich bevind, dit wordt aangegeven met een sterretje '*'_
 
-## git Blame
+## Git Blame
+
 Terwijl ik bezig was met research kwam ik deze git command tegen, de naam vind ik best grappig en ik vroeg mij meteen af wat deze command nou eigenlijk doet.  
 
 `git blame`  
