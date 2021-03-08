@@ -37,8 +37,13 @@ _Prettier is door mij goedgekeurd 👍_
 
 **Linter**
 
-ESlint is een tool om consistente code te verkrijgen en om bugs en errors eruit te vissen zodat je een mooie en goed werkende code hebt.
-Je kan het gebruiken voor je Javascript.
+ESlint is een tool om code te verkrijgen die bugs en errors eruit vist,z odat je een mooie en goed werkende code hebt.  
+Hierdoor blijft de kwaliteit van je code sterk. Je kan het gebruiken voor Javascript bestanden.
+
+Ik schrok wel een beetje toen ik zag dat bijna alles in mijn index.js bestand rood gekleurd werd. Hiervoor is het heel handig dat je met een settings.json bestand aan inschakelen dat ESLint zoveel mogelijk bugs 'repareert'. Het duurde wel even om ESLint te downloaden, met Prettier was het heel makkelijk een extension downloaden via de visual studio code text editor en je kon gelijk beginnen. Dit vond ik wat minder, maar het is het zeker waard voor het helpen en voorkomen van errors. Ondanks dat vind wel dat ESLint heel veel rode lijnen zet ook na dat een groot aantal weg is, het lijkt me dat met deze code helemaal niks mis is, maar nu krijg ik wel het gevoel alsof dat wel zo is... 
+Dus dat is een beetje verwarrend 🤔
+
+ESLint krijgt van mij een  🤷 maybebaby en ook een 👍, want ik zie de handigheid er wel in
 
 
 ***
