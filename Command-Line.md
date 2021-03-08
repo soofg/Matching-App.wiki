@@ -22,13 +22,12 @@ Een aantal git commands die vaak voorbij komen of ik vaak heb gebruikt:
 _geeft aan git aan dat je veranderingen in meerdere bestanden toezegt om straks te commiten._
 
 - `git push origin main`  
-_geeft aan git aan dat je de veranderingen in een of meerdere bestanden wil verzenden naar je github repository._  
-vervolgens wordt er gevraagd of je github gebruikersnaam & github wachtwoord intikt.
-- `git status`
+_geeft aan git aan dat je de veranderingen in een of meerdere bestanden wil verzenden naar je github repository. Vervolgens wordt er gevraagd of je github gebruikersnaam & github wachtwoord intikt._  
+- `git status`  
 _geeft bestanden weer waarvan veranderingen in je locale bestanden zijn gesignaleerd_
-- `git merge`
+- `git merge`  
 _twee branches samenvoegen tot een branch_
-- `git branch`
+- `git branch`  
 _geeft aan in welke branch je project zich bevind, dit wordt aangegeven met een sterretje '*'_
 
 
