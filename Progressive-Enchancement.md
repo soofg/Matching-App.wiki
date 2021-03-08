@@ -10,6 +10,9 @@ Door eerst mobile first als basis te hebben, werk je eerst voor de minst complex
 hoe groter hoe complexer de browser wordt.
 - **progressive webapps die bijna net zo goed werken als native apps**
 
+
+
+
 **Bronnen**
 
 _Progressive Enchancement. (z.d.). Seosability | https://www.seobility.net/en/wiki/Progressive_Enhancement_
