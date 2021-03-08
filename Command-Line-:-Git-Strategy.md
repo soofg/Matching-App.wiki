@@ -21,6 +21,9 @@ Een aantal git commands die vaak voorbij komen of ik vaak heb gebruikt:
 - `git add .`  
 _geeft aan git aan dat je veranderingen in meerdere bestanden toezegt om straks te commiten._
 
+- `git log`  
+_geeft de geschiedenis weer van al je commit messages_
+
 - `git push origin main`  
 _geeft aan git aan dat je de veranderingen in een of meerdere bestanden wil verzenden naar je github repository. Vervolgens wordt er gevraagd of je github gebruikersnaam & github wachtwoord intikt._  
 - `git status`  
@@ -29,5 +32,23 @@ _geeft bestanden weer waarvan veranderingen in je locale bestanden zijn gesignal
 _twee branches samenvoegen tot een branch_
 - `git branch`  
 _geeft aan in welke branch je project zich bevind, dit wordt aangegeven met een sterretje '*'_
+
+## git Blame
+Terwijl ik bezig was met research kwam ik deze git command tegen, de naam vind ik best grappig en ik vroeg mij meteen af wat deze command nou eigenlijk doet.  
+`git blame`  
+_met git blame kan je grondig zoeken in de geschiedenis om problemen te kunnen onderzoeken, wat waren laatste wijzigen in het bestand._
+
+***
+
+
+Bronnen
+https://github.com/k88hudson/git-flight-rules/
+
+https://github.com/git-tips/tips
+
+https://www.atlassian.com/git/tutorials/inspecting-a-repository#:~:text=The%20git%20status%20command%20displays,regarding%20the%20committed%20project%20history.
+
+https://www.atlassian.com/git/tutorials/inspecting-a-repository/git-blame
+
 
 
