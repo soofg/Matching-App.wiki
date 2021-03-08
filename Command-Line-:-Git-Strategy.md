@@ -1,6 +1,7 @@
 # Command Line
 
 ### My Git Strategy
+
 **Het schrijven van Git commit messages**
 
 In mijn git commit messages ga ik beschrijven wat ik net heb gewijzigd of toegevoegd heb in mijn code editor.   
@@ -16,6 +17,7 @@ Git commit messages moeten beschrijvend en duidelijk zijn, zelf merk ik dat dit 
 Vooral als je druk bezig bent met het coderen, maar het is belangrijk om je veranderen goed te beschrijven indien nodig is om dit te herzien.
 
 ### Git Commands
+
 Een aantal git commands die vaak voorbij komen of ik vaak heb gebruikt:
 
  `git add .`  
