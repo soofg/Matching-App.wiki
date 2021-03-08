@@ -35,7 +35,9 @@ _Prettier is door mij goedgekeurd 👍_
 
 
 
-**Linter**
+**Linters**
+
+### ESLint
 
 ESlint is een tool om code te verkrijgen die bugs en errors eruit vist,z odat je een mooie en goed werkende code hebt.  
 Hierdoor blijft de kwaliteit van je code sterk. Je kan het gebruiken voor Javascript bestanden.
