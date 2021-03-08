@@ -3,7 +3,7 @@
 ### **MatchingClothing👚**
 * [Het Concept](https://github.com/soofg/Matching-App/wiki/Concept)
 * [Job Stories](https://github.com/soofg/Matching-App/wiki/Job-stories)
-* [Requirements list]( )
+* [Requirements list](https://github.com/soofg/Matching-App/wiki/Requirements-List )
 * [Codeplan + wireframes]( )
 
 
