@@ -47,6 +47,6 @@ In mijn wiki het linkje [Formatters & Linters](https://github.com/soofg/Matching
 **Bronnen**  
 [Text Themes](https://wpdatatables.com/sublime-text-themes/)  
 [Text Editors](https://kinsta.com/blog/best-text-editors/#brackets)
-Gelezen bron:
-[Text Editor Settings](https://supunkavinda.blog/vscode-editing-settings-json)
+Gelezen bron:  
+[Text Editor Settings](https://supunkavinda.blog/vscode-editing-settings-json)  
 [Text Editor Settings](https://code.visualstudio.com/docs/getstarted/settings)
