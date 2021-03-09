@@ -92,5 +92,5 @@ _Beschrijf altijd uitook al lijkt het logisch!_
       `console.log(error);`  
 `});`
 
-### Bronnen
-*[Clean Code Javascript](https://github.com/ryanmcdermott/clean-code-javascript#variables)
+### Bronnen  
+[Clean Code Javascript](https://github.com/ryanmcdermott/clean-code-javascript#variables)
