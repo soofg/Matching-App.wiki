@@ -17,10 +17,8 @@ hoe groter hoe complexer de browser wordt.
 
 **Bronnen**
 
-_Progressive Enchancement. (z.d.). Seosability | https://www.seobility.net/en/wiki/Progressive_Enhancement_
+[_Seosability_](https://www.seobility.net/en/wiki/Progressive_Enhancement)
 
-_Progressive Enhancement - MDN Web Docs Glossary: Definitions of Web-related terms |  
- MDN (2020, 15 september) MDN Web Docs Mozilla. https://developer.mozilla.org/en-US/docs/Glossary/Progressive_Enhancement_
+[_MDN Web Docs Glossary_](https://developer.mozilla.org/en-US/docs/Glossary/Progressive_Enhancement)
 
-_Online Marketing Agency. (2020a, september 1). Wat is Progressive enhancement?   
-https://onlinemarketingagency.nl/marketingtermen/progressive-enhancement/#:%7E:text=Progressive%20enhancement%20is%20een%20principe,deze%20functies%20niet%20worden%20ondersteund._
+[_Online Marketing Agency_](https://onlinemarketingagency.nl/marketingtermen/progressive-enhancement/#:%7E:text=Progressive%20enhancement%20is%20een%20principe,deze%20functies%20niet%20worden%20ondersteund.)
