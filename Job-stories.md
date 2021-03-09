@@ -30,8 +30,9 @@ zodat ik ze daarna makkelijk kan insturen.
 
 **Gekozen Job story**
 
-**- Wanneer een gebruiker een outfit die ingestuurd is van een andere gebruiker uitkiest,**  
-**wil ik een beoordeling kunnen geven, zodat anderen gebruikers oook een beeld kunnen krijgen over deze gebruiker.**
+**Wanneer ik een outfit voor een bepaalde aanvraag wil samenstellen,  
+dan wil ik merken kunnen selecteren, zodat de gebruiker alleen uit deze opties een outfit kan kiezen.**
+
 
 
 ***
