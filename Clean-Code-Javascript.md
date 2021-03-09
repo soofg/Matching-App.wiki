@@ -72,15 +72,25 @@ _Codeer in een taal! (deze fout maak ik vaak, dat ik wat engels gebruik maar ook
 
 
 ### **Voorbeeld 5**   
-_Codeer in een taal! (deze fout maak ik vaak, dat ik wat engels gebruik maar ook nederlands door elkaar_  
+_Beschrijf altijd uitook al lijkt het logisch!_  
 **Duidelijke Code 🧚**
 
- `.then((result) => {`
-    `console.log('We have a connection to db!');`
-  `})`
-  `.catch((error) => {`
-    `console.log(error);`
-  `});`
+ `.then((result) => {`  
+      `console.log('We have a connection to db!');`  
+ `})`  
+  `.catch((error) => {`  
+      `console.log(error);`  
+`});`
 
 
 **Onduidelijke Code 🧚**
+
+ `.then((r) => {`  
+      `console.log('We have a connection to db!');`  
+ `})`  
+  `.catch((err) => {`  
+      `console.log(error);`  
+`});`
+
+### Bronnen
+*[Clean Code Javascript](https://github.com/ryanmcdermott/clean-code-javascript#variables)
