@@ -24,11 +24,11 @@ Door dit onderzoek heb ik een beter beeld gekregen wat template engines zijn en 
 het wat vertrouwder aanvoelt, je eigenlijk nog steeds veel standaard semantisch correcte HTML code, dit is voor mij de beste optie omdat dit allemaal vrij nieuw is. Wellicht dat we in de toekomst doorschuiven naar pug. 
 
 Bronnen:
-https://dzone.com/articles/nodejs-tutorial-for-beginners-part-2-working-with
+[EJS](https://dzone.com/articles/nodejs-tutorial-for-beginners-part-2-working-with)
 
-https://www.sitepoint.com/a-beginners-guide-to-pug/
+[Pug](https://www.sitepoint.com/a-beginners-guide-to-pug/)
 
-https://www.sitepoint.com/a-beginners-guide-to-handlebars/
+[Handlebars](https://www.sitepoint.com/a-beginners-guide-to-handlebars/)
 
 
 
