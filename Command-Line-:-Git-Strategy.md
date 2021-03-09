@@ -49,13 +49,13 @@ _met git blame kan je grondig zoeken in de geschiedenis om problemen te kunnen o
 
 
 Bronnen
-https://github.com/k88hudson/git-flight-rules/
+[Git Flight Rules](https://github.com/k88hudson/git-flight-rules/)
 
-https://github.com/git-tips/tips
+[Git Tips](https://github.com/git-tips/tips)
 
-https://www.atlassian.com/git/tutorials/inspecting-a-repository#:~:text=The%20git%20status%20command%20displays,regarding%20the%20committed%20project%20history.
+[Atlassian](https://www.atlassian.com/git/tutorials/inspecting-a-repository#:~:text=The%20git%20status%20command%20displays,regarding%20the%20committed%20project%20history.)
 
-https://www.atlassian.com/git/tutorials/inspecting-a-repository/git-blame
+[Atlassian git blame](https://www.atlassian.com/git/tutorials/inspecting-a-repository/git-blame)
 
 
 
