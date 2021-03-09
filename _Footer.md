@@ -1,1 +1,1 @@
-_Sofya Gerges Productions 💜 | 2021 _
+Sofya Gerges Productions 💜 | 2021 
