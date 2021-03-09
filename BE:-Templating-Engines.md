@@ -23,7 +23,7 @@ _Handlebars is een logica-loze templating engine die dynamisch je HTML pagina ge
 Door dit onderzoek heb ik een beter beeld gekregen wat template engines zijn en wat zij kunnen doen. Ik heb uiteindelijk gekozen voor EJS omdat
 het wat vertrouwder aanvoelt, je eigenlijk nog steeds veel standaard semantisch correcte HTML code, dit is voor mij de beste optie omdat dit allemaal vrij nieuw is. Wellicht dat we in de toekomst doorschuiven naar pug. 
 
-Bronnen:
+Bronnen:  
 [EJS](https://dzone.com/articles/nodejs-tutorial-for-beginners-part-2-working-with)
 
 [Pug](https://www.sitepoint.com/a-beginners-guide-to-pug/)
