@@ -41,11 +41,12 @@ Ik heb de Dracula Official plugin gedownload!
 Aangezien ik op het internet afbeeldingen heb kunnen zien van andere sublime plugins, hoefde ik niet meerdere plugins te downloaden.
 Het kleurenpalet van dracula past deels bij mij door de paarsachtige kleuren. 👾💜
 
+# Text Editor Settings
+In mijn wiki het linkje [Formatters & Linters](https://github.com/soofg/Matching-App/wiki/Formatters-&-Linters) had ik de ESLint linter uitgeprobeerd, hier had ik gebruik gemaakt van een settings.json waarmee ik doormiddel van dat bestand code erin stopte die ervoor zorgde dat ESLint automatisch de bugs en welichte errors hersteld als ik het bestand waarin ik werk opsla. Een hidden tool, waarvan er vast meerdere zijn die heel gunstig kunnen zijn
+
 **Bronnen**
-https://wpdatatables.com/sublime-text-themes/
-
-## Text Editor Settings
-
+[Text Themes](https://wpdatatables.com/sublime-text-themes/)
+[Text Editors](https://kinsta.com/blog/best-text-editors/#brackets)
 Gelezen bron:
 https://supunkavinda.blog/vscode-editing-settings-json
 https://code.visualstudio.com/docs/getstarted/settings
