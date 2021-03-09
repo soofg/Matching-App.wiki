@@ -22,10 +22,7 @@ Na het lezen over Visual Studio Code snap ik wel dat dit een zeer populaire text
 
 
 
-### Sublime Text
-
-Sublime Text is een van de meest populaire code-editors die je kunt vinden. Het heeft een heleboel handige functies om programmeurs te helpen productiever te zijn, zoals gesplitst bewerken, syntax highlighting, meerdere selecties, en aangepaste toetscombinaties.
-
+***
 
 
 # Text Editors Themes
