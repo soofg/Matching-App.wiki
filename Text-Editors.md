@@ -3,7 +3,9 @@
  
 ### Sublime Text
 
-Sublime Text is een van de meest populaire code-editors die je kunt vinden. Het heeft een heleboel handige functies om programmeurs te helpen productiever te zijn, zoals gesplitst bewerken, syntax highlighting, meerdere selecties, en aangepaste toetscombinaties.
+Sublime Text is een betaalde text editor die erg licht van gewicht is. Het heeft een heleboel handige functies om programmeurs te helpen productiever te zijn, zoals gesplitst bewerken, syntax highlighting, meerdere selecties, en aangepaste toetscombinaties. Door dat er snelkoppelingen en zoekhulpmiddelen beschikbaar zijn om onmiddellijk bepaalde functies te vinden en wijzigingen in meerdere regels tegelijk aan te brengen maaakt dit sublime text een slimme en tijdbesparende text editor. Sublime text heeft ook een ingebouwde extentions bibliotheek ( Python API ) waar je veel gebruik kan maken tijdens het werken.
+
+Dit is de eerste keer dat ik een betaalde text editor zie, op de bron stond dat het $80 dollar kostte om gebruik te maken van sublime text. Ondanks dat er stond dat het niet systeemgebonden is vind ik het nog steeds erg prijzig. Ik heb het gevoel dat andere gratis text editors hetzelfde doen en misschien zelfs nog beter. Ik zou graag willen weten of er mee achter zit, maar dat kan jammer genoeg niet uittesten.
 
 ### Brackets
 
