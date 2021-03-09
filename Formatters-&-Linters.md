@@ -54,5 +54,5 @@ ESLint krijgt van mij een  🤷 maybebaby en ook een 👍, want ik zie de handig
 **Bronnen**
 
 [Beautify](https://www.designbombs.com/best-free-brackets-extensions/)  
-[Prettier](https://www.codereadability.com/automated-code-formatting-with-prettier/)
+[Prettier](https://www.codereadability.com/automated-code-formatting-with-prettier/)  
 [ESLint](https://eslint.org/docs/user-guide/getting-started#:~:text=ESLint%20is%20a%20tool%20for,uses%20Espree%20for%20JavaScript%20parsing)
