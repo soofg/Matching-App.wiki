@@ -48,7 +48,7 @@ _met git blame kan je grondig zoeken in de geschiedenis om problemen te kunnen o
 ***
 
 
-Bronnen
+Bronnen  
 [Git Flight Rules](https://github.com/k88hudson/git-flight-rules/)
 
 [Git Tips](https://github.com/git-tips/tips)
