@@ -1,4 +1,46 @@
 # High Order Functions
  
-**Abstraction**
-Abstractions verbergen details en zorgen dat we op een hoger en abstracter level.
+**Abstraction**  
+Abstractions verbergen details en zorgen dat we op een abstracter level.
+Als je gaat programmeren kan je niet je vertrouwen zetten op alles grondig uitschrijven voor de computer.
+
+**Higher-order functions**  
+High-order functions zijn functies die op andere functies werken.
+Zo krijg je met deze functies meer grip op de acties.  
+
+_Voorbeelden_  
+Functies die nieuwe functies creeeren:   
+`function greaterThan(n) {`  
+`return m => m > n;`  
+`}`  
+`let greaterThan10 = greaterThan(10);`  
+`console.log(greaterThan10(11));`  
+`// → true`
+
+Functies die andere functies veranderen:         
+`function noisy(f) {`  
+`return (...args) => {`  
+`console.log("calling with", args);`  
+`let result = f(...args);`  
+`console.log("called with", args, ", returned", result);`  
+`return result;`  
+`};`  
+`}`  
+`noisy(Math.min)(3, 2, 1);`  
+`// → calling with [3, 2, 1]`  
+`// → called with [3, 2, 1] , returned 1`
+
+functies die nieuwe soorten controlestromen bieden:  
+`function unless(test, then) {`  
+`if (!test) then();`  
+`}`  
+
+`repeat(3, n => {`  
+`unless(n % 2 == 1, () => {`  
+`console.log(n, "is even");`  
+`});`  
+`});`  
+`// → 0 is even`  
+`// → 2 is even`
+
+
