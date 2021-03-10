@@ -20,3 +20,52 @@ x = 100;
 ```
 _Output_  
 `ReferenceError: x is not defined`
+
+Hier krijgen we een error door. Maar x een waarde geven en daaronder gelijk var = x geven, zorgt ervoor dat er geen error ontstaat. Omdat
+
+```
+```
+
+|Name |Quantity|
+|-----|--------|
+|Apple|3       |
+|Egg  |12      |
+|Egg  |12      |
+
+
+Een ander voorbeeld:
+```
+// Initialize x in the global scope
+var x = 100;
+
+function hoist() {
+  // A condition that should not affect the outcome of the code
+  if (false) {
+    var x = 200;
+  }
+  console.log(x);
+}
+
+hoist();
+```
+_Output_  
+`undefined`
+
+
+Als we `let` en `const` zouden gebruiken krijgen we geen `undefined`, deze zijn namelijke block-scoped & `var` is function scoped. Hoisting gebeurt niet hen, zoals hieronder te zien is.
+```
+// Initialize x in the global scope
+let x = true;
+
+function hoist() {
+  // Initialize x in the function scope
+  if (3 === 4) {
+    let x = false;
+  }
+  console.log(x);
+}
+
+hoist();
+```
+_Output_  
+`true`
