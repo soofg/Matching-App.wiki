@@ -9,7 +9,7 @@
 
 ### **Research**
 * [Template Engines](https://github.com/soofg/Matching-App/wiki/BE:-Templating-Engines )
-* [Progressive Enchanchment](https://github.com/soofg/Matching-App/wiki/Progressive-Enchancement)
+* [Front-end: Progressive Enchanchment](https://github.com/soofg/Matching-App/wiki/Progressive-Enchancement)
 * [Formatters & Linters](https://github.com/soofg/Matching-App/wiki/Formatters-&-Linters)
 * [Text editors](https://github.com/soofg/Matching-App/wiki/Text-Editors)
 * [Command Line: Git Strategy]( https://github.com/soofg/Matching-App/wiki/Command-Line-:-Git-Strategy)
@@ -21,7 +21,7 @@
 * [The Document Object Model](https://github.com/soofg/Matching-App/wiki/The-Document-Object-Model)
 * [Handling Events](https://github.com/soofg/Matching-App/wiki/Handling-Events)
 * [HTTP and Forms](https://github.com/soofg/Matching-App/wiki/HTTPS-and-Forms)
-* [High-Order Functions]()
+* [High-Order Functions](https://github.com/soofg/Matching-App/wiki/High-Order-Functions)
 
 
 ### **Attachments📎**
