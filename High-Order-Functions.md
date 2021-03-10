@@ -43,4 +43,23 @@ functies die nieuwe soorten controlestromen bieden:
 `// → 0 is even`  
 `// → 2 is even`
 
+**Filtering Arrays**
+Het filteren van elementen uit een die niet door de test komen.
+`function filter(array, test) {`  
+`let passed = [];`  
+`for (let element of array) {`  
+`if (test(element)) {`  
+`passed.push(element);`  
+`}`  
+`}`  
+`return passed;`  
+`}`
+
+_forEach aen filter, zijn standaard array methodes._
+- forEach kan je gebruiken om over elk in een array heen te gaan (loop)
+- filter method stuurt een nieuwe array met alleen de elementen die aangevraagd zijn.
+- map method transformeer je een array door elk element in een functie te zetten.
+- reduce method om alle elementen in een array to een value om te zetten.
+
+
 
