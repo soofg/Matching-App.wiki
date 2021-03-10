@@ -14,6 +14,13 @@
 * [Text editors](https://github.com/soofg/Matching-App/wiki/Text-Editors)
 * [Command Line: Git Strategy]( https://github.com/soofg/Matching-App/wiki/Command-Line-:-Git-Strategy)
 * [Clean Code Javascript](https://github.com/soofg/Matching-App/wiki/Clean-Code-Javascript)
+* [Scope Javascript](https://github.com/soofg/Matching-App/wiki/Scope-Javascript)
+* [Context Javascript](https://github.com/soofg/Matching-App/wiki/Scope-Javascript)
+* [Hoisting Javascript](https://github.com/soofg/Matching-App/wiki/Scope-Javascript)
+* [Closure Javascript](https://github.com/soofg/Matching-App/wiki/Scope-Javascript)
+
+
+
 
 ### **Eloquent Javascript Book** _[Front-end]_
 * [Data Structures](https://github.com/soofg/Matching-App/wiki/Data-Structures)
