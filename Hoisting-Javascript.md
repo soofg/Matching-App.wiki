@@ -21,16 +21,16 @@ x = 100;
 _Output_  
 `ReferenceError: x is not defined`
 
-Hier krijgen we een error door. Maar x een waarde geven en daaronder gelijk var = x geven, zorgt ervoor dat er geen error ontstaat. Omdat
+Hier krijgen we een error door. 
 
-```
-```
+***
 
-|Name |Quantity|
-|-----|--------|
-|Apple|3       |
-|Egg  |12      |
-|Egg  |12      |
+
+|Trefwoord|Scope         |Hoisting|Can be reassigned|can be redeclared|
+|---------|--------------|--------|-----------------|-----------------|
+|var      |Function scope|Ja      |Ja               |Ja               |
+|let      |Block scope   |Nee     |Ja               |Nee              |
+|const    |Block scope   |Nee     |Nee              |Nee              |
 
 
 Een ander voorbeeld:
@@ -69,3 +69,6 @@ hoist();
 ```
 _Output_  
 `true`
+
+**Bronnen**  
+[Understanding Variables, Scope, and Hoisting in JavaScript](https://www.digitalocean.com/community/tutorials/understanding-variables-scope-hoisting-in-javascript)
