@@ -1,5 +1,6 @@
 ### [Sofya's MatchingAppWiki☁️](https://github.com/soofg/Matching-App/wiki/Sofya's-MatchingAppWiki%E2%98%81%EF%B8%8F)
 ***
+_Speciale message voor docent front-end, Alles wat onder het kopje Research Javascript staat is voor het vak Frontend,_
 ### **MatchingClothing👚**
 * [Het Concept](https://github.com/soofg/Matching-App/wiki/Concept)
 * [Job Stories](https://github.com/soofg/Matching-App/wiki/Job-stories)
