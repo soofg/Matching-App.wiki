@@ -1,6 +1,6 @@
 ### [Sofya's MatchingAppWiki☁️](https://github.com/soofg/Matching-App/wiki/Sofya's-MatchingAppWiki%E2%98%81%EF%B8%8F)
 ***
-_Speciale message voor docent front-end, Alles wat onder het kopje Research Javascript staat is voor het vak Frontend,_
+_Speciale message voor docent front-end, Alles wat onder het kopjes **Research Javascript** & **Eloquent Javascript Book** staat is voor het vak Frontend. En de twee pagina's **Codeplan + wireframes** en **Progressive Enchanchment**_
 ### **MatchingClothing👚**
 * [Het Concept](https://github.com/soofg/Matching-App/wiki/Concept)
 * [Job Stories](https://github.com/soofg/Matching-App/wiki/Job-stories)
@@ -10,7 +10,7 @@ _Speciale message voor docent front-end, Alles wat onder het kopje Research Java
 
 ### **Research**
 * [Template Engines](https://github.com/soofg/Matching-App/wiki/BE:-Templating-Engines )
-* [Front-end: Progressive Enchanchment](https://github.com/soofg/Matching-App/wiki/Progressive-Enchancement)
+* [Progressive Enchanchment Front-end:](https://github.com/soofg/Matching-App/wiki/Progressive-Enchancement)
 * [Formatters & Linters](https://github.com/soofg/Matching-App/wiki/Formatters-&-Linters)
 * [Text editors](https://github.com/soofg/Matching-App/wiki/Text-Editors)
 * [Command Line: Git Strategy]( https://github.com/soofg/Matching-App/wiki/Command-Line-:-Git-Strategy)
