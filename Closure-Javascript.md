@@ -2,6 +2,7 @@
 Een closure is een functie die toegang heeft tot de variabele vanuit het bereik van een andere functie.
 `sayMyName` is in het voorbeeld hieronder een closure, omdat het toegang heeft opde variable greeting en uiteindelijk de hele output formuleert.
 Omdat `sayMyName` in dezelfde functie staat als greeting is dit mogelijk.
+
 ```
 function buildName(name) { 
     var greeting = "Hello, " + name + "!"; 
@@ -22,10 +23,10 @@ Onthoud:
 - Closures zijn geneste functies die toegang hebben tot de outer scope
 - Nadat de buitenste functie is teruggekeerd, voorkomen we, door een verwijzing naar de binnenste functie (de closures) te bewaren, dat het buitenste bereik wordt vernietigd.
 
-```
+
 Alle drie de aanroepen van de functie `myContor` hebben toegang tot dezelfde outer scope `function buildContor(i)`, dus tot dezelfde contor variabele (`var contor` en `var displayContor`) Als een van hen deze verandert, zal de volgende aanroep de waarde veranderd worden.
 `myContor`wordt onderbroken maar blijft consistent.
-
+```
 function buildContor(i) { 
     var contor = i;
     var displayContor = function() {
