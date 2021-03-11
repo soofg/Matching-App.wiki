@@ -20,7 +20,7 @@
 * [Scope Javascript](https://github.com/soofg/Matching-App/wiki/Scope-Javascript)
 * [Context Javascript](https://github.com/soofg/Matching-App/wiki/Context-Javascript)
 * [Hoisting Javascript](https://github.com/soofg/Matching-App/wiki/Hoisting-Javascript)
-* [Closure Javascript](https://github.com/soofg/Matching-App/wiki/Scope-Javascript)
+* [Closure Javascript](https://github.com/soofg/Matching-App/wiki/Closure-Javascript)
 
 ### **Eloquent Javascript Book** _[Front-end]_
 * [Data Structures](https://github.com/soofg/Matching-App/wiki/Data-Structures)
