@@ -4,7 +4,7 @@ html + css sketch of design - short description of changes in layout.
 html + css + js sketch of design - short description of extra functionalities.
 
 ### Design Schetsen van het ontwerp:
-![image](https://github.com/soofg/Matching-App/blob/main/imageswiki/Landingspagins.jpg)
+![image](https://github.com/soofg/Matching-App/blob/main/imageswiki/Landingspagina.jpg)
 ![image](https://github.com/soofg/Matching-App/blob/main/imageswiki/Menu%20%E2%80%93%201.jpg)
 ![image](https://github.com/soofg/Matching-App/blob/main/imageswiki/Formulier.jpg)
 ![image](https://github.com/soofg/Matching-App/blob/main/imageswiki/Aanvragen.jpg)
