@@ -6,6 +6,7 @@ _Speciale message voor docent front-end, Alles wat onder de kopjes **Research Ja
 * [Job Stories](https://github.com/soofg/Matching-App/wiki/Job-stories)
 * [Requirements list](https://github.com/soofg/Matching-App/wiki/Requirements-List )
 * [Codeplan + wireframes](https://github.com/soofg/Matching-App/wiki/Front-end:-Codeplan )
+* [Het Database Model](https://github.com/soofg/Matching-App/wiki/Database-Model)
 
 
 ### **Research**
