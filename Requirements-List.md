@@ -4,7 +4,7 @@
 _merken: kunnen winkels of echte merken zijn._  
 _categories: kledingstukken bijv. jurken, broeken, schoenen etc._
 - **kledingitems uitkiezen**
-- **formulieren versturen voor outfit advies aanvragen **   
+- **formulieren versturen voor outfit advies aanvragen**   
 _Outfit help request_
 - **vriendenlijst kunnen bekijken**
 - **advies aanvragen van anderen gebruikers kunnen zien**
