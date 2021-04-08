@@ -7,7 +7,7 @@ Als de roltrap niet meer werkt, kunnen mensen nog steeds van A naar B komen door
 
 Dit principe moet dus toegepast worden op het web, doormiddel van progressive enchancement zorgen wij als ontwikkelaars ervoor dat onze website tijdens slechte internetverbinding, verouderde browser, op mobiel etc. nog steeds in grote lijnen werkt. En dat de gebruiker de website kan blijven gebruiken. 
 
-Hieronder een aantal voorwaarden voor progressive enchancement:
+Hieronder een aantal voorwaarden voor progressive enchancement zelf:
 
 * Basiscontent moet toegankelijk zijn voor alle webbrowsers
 * Basisfunctionaliteit moet toegankelijk zijn voor alle webbrowsers
@@ -17,7 +17,7 @@ Hieronder een aantal voorwaarden voor progressive enchancement:
 * De webbrowservoorkeuren van de eindgebruiker worden gerespecteerd
 (bron: FreeCodeCamp)
 
-Voorbeelden van Progressive Enchancement:
+**Voorbeelden van Progressive Enchancement:**
 - **semantische HTML > CSS > Javascript**
 - **van mobile first naar desktop**  
 Door eerst mobile first als basis te hebben, werk je eerst voor de minst complexe browsers iets uit,   
