@@ -1,6 +1,8 @@
 # Progressive Enhancement Findings
 _Wat is Progressive Enhancement?_
 
+![PE](https://user-images.githubusercontent.com/70442106/114098606-e13e5200-98c1-11eb-93ba-de16458a66d6.png)
+
 Progressive Enhancement is een ontwerpfilosofie die essentiele content en een de goede basis voorop en uiteindelijk stap voor stap verbetert wordt. Hierdoor zorgt het ervoor dat gebruikers met de nieuwste / meest recents browsers de best mogelijke ervaring meekrijgen.
 Progressive Enhancement is goed te vergelijken met een metafoor, namelijk de roltrap.
 Als de roltrap niet meer werkt, kunnen mensen nog steeds van A naar B komen door het trapgedeelte van de roltrap te gebruiken, deze blijft ten alle tijde beschikbaar wat er ook gebeurt.
