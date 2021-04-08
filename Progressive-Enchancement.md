@@ -26,4 +26,6 @@ hoe groter hoe complexer de browser wordt.
 
 [_MDN Web Docs Glossary_](https://developer.mozilla.org/en-US/docs/Glossary/Progressive_Enhancement)
 
-[_Online Marketing Agency_](https://onlinemarketingagency.nl/marketingtermen/progressive-enhancement/#:%7E:text=Progressive%20enhancement%20is%20een%20principe,deze%20functies%20niet%20worden%20ondersteund.)
+[_Online Marketing Agency_](https://onlinemarketingagency.nl/marketingtermen/progressive-enhancement/#:%7E:text=Progressive%20enhancement%20is%20een%20principe,deze%20functies%20niet%20worden%20ondersteund.)  
+
+[_Progressive Enchancement_](https://fronteers.nl/blog/2015/05/ontwikkelen-met-progressive-enhancement)
