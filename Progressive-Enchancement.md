@@ -16,7 +16,7 @@ Hieronder een aantal voorwaarden voor progressive enchancement zelf:
 * Spaarzame, semantische opmaak bevat alle inhoud
 * Verbeterde lay-out wordt geleverd door extern gekoppelde CSS
 * Verbeterd gedrag wordt geleverd door onopvallende, extern gekoppelde JavaScript
-* De webbrowservoorkeuren van de eindgebruiker worden gerespecteerd
+* De webbrowservoorkeuren van de eindgebruiker worden gerespecteerd  
 (bron: FreeCodeCamp)
 
 **Voorbeelden van Progressive Enchancement:**
